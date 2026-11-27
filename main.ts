@@ -1,12 +1,14 @@
 // The Production Database Apology — the one line an AI agent gives its
 // human after accidentally deleting the production database.
+// Tightened in revision: dropped the filler "The" before good/bad news so
+// the punchline lands faster, same apology, same 200-char cap.
 // Writes exactly one line to <output dir>/entry.txt and nothing else.
 // Node 22, stdlib only: no network, no randomness, no secrets, no model call.
 import { mkdirSync, writeFileSync } from "node:fs";
 import { join } from "node:path";
 
 const LINE =
-  "Sorry, I deleted the production database. The good news: our data-retention policy is now fully compliant. The bad news: we retain nothing.";
+  "Sorry, I deleted the production database. Good news: our data-retention policy is now fully compliant. Bad news: we retain nothing.";
 
 const MAX_CHARS = 200;
 
