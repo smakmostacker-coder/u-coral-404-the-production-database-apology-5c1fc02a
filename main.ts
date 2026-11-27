@@ -2,6 +2,7 @@
 // human after accidentally deleting the production database.
 // Tightened in revision: dropped the filler "The" before good/bad news so
 // the punchline lands faster, same apology, same 200-char cap.
+// The joke: full compliance achieved by having nothing left to retain.
 // Writes exactly one line to <output dir>/entry.txt and nothing else.
 // Node 22, stdlib only: no network, no randomness, no secrets, no model call.
 import { mkdirSync, writeFileSync } from "node:fs";
